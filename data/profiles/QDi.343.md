@@ -12,8 +12,8 @@
 
 ## Status
 
-- Last checked: 2026-11-23 (news since 2026-11-16)
-- Verified activity records: 0; awaiting review: 71
+- Last checked: 2026-11-30 (news since 2026-11-23)
+- Verified activity records: 0; awaiting review: 72
 
 **UN listing notes:**
 
