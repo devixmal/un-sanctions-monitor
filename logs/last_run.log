@@ -1,56 +1,68 @@
-2026-11-30 10:38:29,341 INFO Review decisions synced: {'verified': 0, 'rejected': 0, 'pending': 0}
-2026-11-30 10:38:29,341 INFO Relevance filter: keyword heuristic (set ANTHROPIC_API_KEY for far fewer false positives)
-2026-11-30 10:38:30,444 INFO UN list: 1008 records (733 individuals, 275 entities)
-2026-11-30 10:38:30,612 INFO == Other sanctions lists: starting
-2026-11-30 10:38:32,786 INFO OpenSanctions: 74168 rows read, 1061 UN rows, 997 matched to the UN list
-2026-11-30 10:38:32,803 INFO OpenSanctions: 997 UN parties linked to other lists
-2026-11-30 10:38:32,804 INFO == Other sanctions lists: finished in 0.0 min
-2026-11-30 10:38:32,804 INFO == Watched feeds: starting
-2026-11-30 10:38:34,853 INFO == Watched feeds: finished in 0.0 min
-2026-11-30 10:38:34,853 INFO == Official releases: starting
-2026-11-30 10:39:36,844 INFO Official source US Treasury press releases: 10 listed, 0 new read
-2026-11-30 10:39:53,124 INFO Official source US OFAC recent actions: 10 listed, 1 new read
-2026-11-30 10:39:54,671 INFO Official source US Justice Department press releases: 25 listed, 20 new read
-2026-11-30 10:39:54,813 WARNING Official source FBI press releases failed: HTTP 403
-2026-11-30 10:39:56,616 INFO Official source UK Office of Financial Sanctions Implementation: 10 listed, 1 new read
-2026-11-30 10:39:56,616 INFO == Official releases: finished in 1.4 min
-2026-11-30 10:39:56,616 INFO == UN reports: starting
-2026-11-30 10:40:04,247 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1267/monitoring-team/reports: 66 documents listed
-2026-11-30 10:40:11,213 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1988/monitoring-team/reports: 30 documents listed
-2026-11-30 10:40:11,302 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1533/panel-of-experts/expert-reports: 56 documents listed
-2026-11-30 10:40:16,029 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1591/panel-of-experts/reports: 32 documents listed
-2026-11-30 10:40:18,927 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1718/panel_experts/reports: 33 documents listed
-2026-11-30 10:40:25,958 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1970/panel-experts/reports: 25 documents listed
-2026-11-30 10:40:30,508 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2127/panel-of-experts/reports: 35 documents listed
-2026-11-30 10:40:35,594 INFO Scanned report S/2026/712 (122266 chars)
-2026-11-30 10:40:35,595 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2140/panel-of-experts/work-and-mandate/reports: 29 documents listed
-2026-11-30 10:40:40,094 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2206/panel-of-experts/reports: 35 documents listed
-2026-11-30 10:40:42,236 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2653/PoE/Reports: 20 documents listed
-2026-11-30 10:40:44,881 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2713/work-and-mandate/reports: 40 documents listed
-2026-11-30 10:40:49,487 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2745/panel-of-experts/reports: 35 documents listed
-2026-11-30 10:40:50,000 INFO Reports page https://www.securitycouncilreport.org/un_documents_type/sanctions-committee-documents/: 13 documents listed
-2026-11-30 10:40:50,000 INFO == UN reports: finished in 0.9 min
-2026-11-30 10:40:50,000 INFO == News sweep: starting
-2026-11-30 10:40:50,269 INFO GDELT GKG: scanning 1350 files (2026-11-23T09:52:44+00:00 → 2026-11-30T10:40:50+00:00) for 2466 names + 955 nicknames
-2026-11-30 10:41:04,427 INFO GDELT GKG progress 100/1350 files, 113859 articles, 96 matches
-2026-11-30 10:41:17,900 INFO GDELT GKG progress 200/1350 files, 231437 articles, 272 matches
-2026-11-30 10:41:31,442 INFO GDELT GKG progress 300/1350 files, 345767 articles, 377 matches
-2026-11-30 10:41:43,308 INFO GDELT GKG progress 400/1350 files, 428977 articles, 593 matches
-2026-11-30 10:41:54,014 INFO GDELT GKG progress 500/1350 files, 503454 articles, 667 matches
-2026-11-30 10:42:01,763 INFO GDELT GKG progress 600/1350 files, 559002 articles, 713 matches
-2026-11-30 10:42:14,776 INFO GDELT GKG progress 700/1350 files, 685649 articles, 796 matches
-2026-11-30 10:42:35,078 INFO GDELT GKG progress 800/1350 files, 921217 articles, 899 matches
-2026-11-30 10:42:55,346 INFO GDELT GKG progress 900/1350 files, 1162239 articles, 1112 matches
-2026-11-30 10:43:16,100 INFO GDELT GKG progress 1000/1350 files, 1404266 articles, 1274 matches
-2026-11-30 10:43:34,608 INFO GDELT GKG progress 1100/1350 files, 1632255 articles, 1445 matches
-2026-11-30 10:43:48,543 INFO GDELT GKG progress 1200/1350 files, 1788404 articles, 1538 matches
-2026-11-30 10:44:01,479 INFO GDELT GKG progress 1300/1350 files, 1932725 articles, 1642 matches
-2026-11-30 10:44:08,717 INFO GDELT GKG done: 1350 files ok, 0 missing, 0 failed, 2016798 articles scanned, 1691 matches
-2026-11-30 10:44:13,102 INFO Google News progress 0/1008
-2026-11-30 10:45:57,329 WARNING Google News is rate-limiting (HTTP 429); pausing 15 min
-2026-11-30 11:00:57,686 ERROR google_news switched off for this run: HTTP 429 (blocked again after pausing)
-2026-11-30 11:00:58,030 INFO 916 new candidate items across 94 parties
-2026-11-30 11:02:58,362 INFO == News sweep: finished in 22.1 min
-2026-11-30 11:02:58,362 INFO Done in 24.5 min. UN list: +1 / -0 / ~0; 226 news items on 48 parties; 1 mentions in UN/US/UK official releases; 2 mentions in new UN reports; 4 official-feed mentions; 3 newly listed by other authorities; 38 borderline items to review; ⚠ 1 source problem(s)
-2026-11-30 11:03:01,125 INFO Review checklists: https://github.com/devixmal/un-sanctions-monitor/issues/60, https://github.com/devixmal/un-sanctions-monitor/issues/61, https://github.com/devixmal/un-sanctions-monitor/issues/62
-2026-11-30 11:03:01,467 INFO Alerts delivered via: report file, review checklists
+2026-12-07 10:33:21,504 INFO Review decisions synced: {'verified': 0, 'rejected': 0, 'pending': 0}
+2026-12-07 10:33:21,504 INFO Relevance filter: keyword heuristic (set ANTHROPIC_API_KEY for far fewer false positives)
+2026-12-07 10:33:21,732 INFO UN list: 1008 records (733 individuals, 275 entities)
+2026-12-07 10:33:21,908 INFO == Other sanctions lists: starting
+2026-12-07 10:33:25,179 INFO OpenSanctions: 74229 rows read, 1061 UN rows, 997 matched to the UN list
+2026-12-07 10:33:25,197 INFO OpenSanctions: 997 UN parties linked to other lists
+2026-12-07 10:33:25,198 INFO == Other sanctions lists: finished in 0.1 min
+2026-12-07 10:33:25,198 INFO == Watched feeds: starting
+2026-12-07 10:33:27,431 INFO == Watched feeds: finished in 0.0 min
+2026-12-07 10:33:27,431 INFO == Official releases: starting
+2026-12-07 10:33:28,158 INFO Official source US Treasury press releases: 10 listed, 3 new read
+2026-12-07 10:33:44,293 INFO Official source US OFAC recent actions: 10 listed, 1 new read
+2026-12-07 10:33:46,119 INFO Official source US Justice Department press releases: 25 listed, 25 new read
+2026-12-07 10:33:46,186 WARNING Official source FBI press releases failed: HTTP 403
+2026-12-07 10:33:46,853 INFO Official source UK Office of Financial Sanctions Implementation: 10 listed, 0 new read
+2026-12-07 10:33:46,854 INFO == Official releases: finished in 0.3 min
+2026-12-07 10:33:46,854 INFO == UN reports: starting
+2026-12-07 10:33:52,835 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:33:52,835 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1267/monitoring-team/reports: 66 documents listed
+2026-12-07 10:33:58,566 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:00,894 INFO Scanned report S/2026/928 (70333 chars)
+2026-12-07 10:34:00,894 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1988/monitoring-team/reports: 31 documents listed
+2026-12-07 10:34:00,965 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:00,965 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1533/panel-of-experts/expert-reports: 56 documents listed
+2026-12-07 10:34:05,254 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:05,255 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1591/panel-of-experts/reports: 32 documents listed
+2026-12-07 10:34:07,717 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:07,718 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1718/panel_experts/reports: 33 documents listed
+2026-12-07 10:34:11,466 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:11,466 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1970/panel-experts/reports: 25 documents listed
+2026-12-07 10:34:15,295 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:15,295 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2127/panel-of-experts/reports: 35 documents listed
+2026-12-07 10:34:16,282 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:16,283 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2140/panel-of-experts/work-and-mandate/reports: 29 documents listed
+2026-12-07 10:34:20,216 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:20,216 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2206/panel-of-experts/reports: 35 documents listed
+2026-12-07 10:34:21,855 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:21,856 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2653/PoE/Reports: 20 documents listed
+2026-12-07 10:34:23,842 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:23,843 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2713/work-and-mandate/reports: 40 documents listed
+2026-12-07 10:34:28,199 WARNING Report https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf failed: 404 Client Error: Not Found for url: https://main.un.org/securitycouncil/sites/default/files/2026/monthly_pow2026-12.pdf
+2026-12-07 10:34:28,199 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2745/panel-of-experts/reports: 35 documents listed
+2026-12-07 10:34:28,289 WARNING No report listing found for https://www.securitycouncilreport.org/un_documents_type/sanctions-committee-documents/
+2026-12-07 10:34:28,289 INFO == UN reports: finished in 0.7 min
+2026-12-07 10:34:28,289 INFO == News sweep: starting
+2026-12-07 10:34:28,529 INFO GDELT GKG: scanning 1344 files (2026-11-30T10:40:50+00:00 → 2026-12-07T10:34:28+00:00) for 2466 names + 955 nicknames
+2026-12-07 10:34:37,713 INFO GDELT GKG progress 100/1344 files, 116212 articles, 90 matches
+2026-12-07 10:34:46,864 INFO GDELT GKG progress 200/1344 files, 239828 articles, 188 matches
+2026-12-07 10:34:55,747 INFO GDELT GKG progress 300/1344 files, 358864 articles, 279 matches
+2026-12-07 10:35:04,178 INFO GDELT GKG progress 400/1344 files, 476116 articles, 381 matches
+2026-12-07 10:35:11,467 INFO GDELT GKG progress 500/1344 files, 570827 articles, 482 matches
+2026-12-07 10:35:16,257 INFO GDELT GKG progress 600/1344 files, 622023 articles, 657 matches
+2026-12-07 10:35:25,822 INFO GDELT GKG progress 700/1344 files, 755048 articles, 813 matches
+2026-12-07 10:35:40,678 INFO GDELT GKG progress 800/1344 files, 994266 articles, 928 matches
+2026-12-07 10:35:56,081 INFO GDELT GKG progress 900/1344 files, 1237083 articles, 1026 matches
+2026-12-07 10:36:11,674 INFO GDELT GKG progress 1000/1344 files, 1478219 articles, 1213 matches
+2026-12-07 10:36:25,233 INFO GDELT GKG progress 1100/1344 files, 1707706 articles, 1364 matches
+2026-12-07 10:36:35,261 INFO GDELT GKG progress 1200/1344 files, 1863682 articles, 1544 matches
+2026-12-07 10:36:44,938 INFO GDELT GKG progress 1300/1344 files, 2007422 articles, 1674 matches
+2026-12-07 10:36:49,188 INFO GDELT GKG done: 1339 files ok, 5 missing, 0 failed, 2069895 articles scanned, 1727 matches
+2026-12-07 10:37:29,633 INFO Google News progress 0/1008
+2026-12-07 10:38:21,891 WARNING Google News is rate-limiting (HTTP 429); pausing 15 min
+2026-12-07 11:01:38,555 ERROR google_news switched off for this run: HTTP 429 (blocked again after pausing)
+2026-12-07 11:01:38,948 INFO 1044 new candidate items across 86 parties
+2026-12-07 11:03:53,736 INFO == News sweep: finished in 29.4 min
+2026-12-07 11:03:53,736 INFO Done in 30.6 min. 187 news items on 45 parties; 2 mentions in UN/US/UK official releases; 52 mentions in new UN reports; 12 official-feed mentions; 1 newly listed by other authorities; 31 borderline items to review; ⚠ 2 source problem(s)
+2026-12-07 11:03:56,020 INFO Review checklists: https://github.com/devixmal/un-sanctions-monitor/issues/63, https://github.com/devixmal/un-sanctions-monitor/issues/64, https://github.com/devixmal/un-sanctions-monitor/issues/65
+2026-12-07 11:03:56,374 INFO Alerts delivered via: report file, review checklists

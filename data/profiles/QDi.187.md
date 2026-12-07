@@ -10,8 +10,8 @@
 
 ## Status
 
-- Last checked: 2026-11-30 (news since 2026-11-23)
-- Verified activity records: 0; awaiting review: 25
+- Last checked: 2026-12-07 (news since 2026-11-30)
+- Verified activity records: 0; awaiting review: 28
 - UN listing notes mention: detained, convicted (see notes below)
 
 **UN listing notes:**

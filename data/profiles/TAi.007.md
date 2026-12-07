@@ -13,8 +13,8 @@
 
 ## Status
 
-- Last checked: 2026-11-30 (news since 2026-11-23)
-- Verified activity records: 0; awaiting review: 3
+- Last checked: 2026-12-07 (news since 2026-11-30)
+- Verified activity records: 0; awaiting review: 4
 
 **UN listing notes:**
 
