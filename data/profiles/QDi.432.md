@@ -2,22 +2,23 @@
 
 **UN reference:** QDi.432 · **Type:** individual · **Regime:** Al-Qaida · **Listed:** 2021-12-29
 
-**Also known as:** Ashraf al-Gizani; Abu ‘Ubaydah al-Kafi; Achref Ben Fethi Ben Mabrouk Guizani; Achraf Ben Fathi Ben Mabrouk Guizani
+**Also known as:** Ashraf al-Gizani; Abu ‘Ubaydah al-Kafi; Achref Ben Fethi Ben Mabrouk Guizani; Achraf Ben Fathi Ben Mabrouk Guizani; Abu Obeida El Kefi
 **Original script:** أشرف القيزاني
 **Nationality:** Tunisia
 **Countries:** Tunisia
 **Date(s) of birth:** 1991-10-05
-**Documents:** National Identification Number 13601334 Tunisia
-**Also sanctioned by:** Argentina RePET Sanctions, Australian Sanctions Consolidated List, Belgian Financial Sanctions, EU Consolidated Travel Bans, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Hong Kong Targeted Financial Sanctions (Cap. 537), Indonesian List of Suspected Terrorists and Terrorist Organizations, Israel Terrorists Organizations and Unauthorized Associations lists, Japan Economic Sanctions and List of Eligible People, Moldovan Sanctions for Terrorism and Proliferation of WMD, Monaco National Fund Freezing List, Polish Sanctions Countering Money Laundering and Terror Financing, Qatar Unified Record of Persons and Entities on Sanction List, Saudi Arabia National Terrorism List (UNSCR 1373), South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, Türkiye Asset Freezing Sanctions List (MASAK), UK FCDO Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL), Ukraine SFMS Blacklist
+**Documents:** National Identification Number 13601334 Tunisia; Passport R942354 Tunisia
+**Also sanctioned by:** Argentina RePET Sanctions, Australian Sanctions Consolidated List, Belgian Financial Sanctions, EU Consolidated Travel Bans, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Hong Kong Targeted Financial Sanctions (Cap. 537), Indonesian List of Suspected Terrorists and Terrorist Organizations, Israel Terrorists Organizations and Unauthorized Associations lists, Japan MOF Economic Sanctions and List of Designated Persons, Moldovan Sanctions for Terrorism and Proliferation of WMD, Monaco National Fund Freezing List, Polish Sanctions Countering Money Laundering and Terror Financing, Qatar Unified Record of Persons and Entities on Sanction List, Saudi Arabia National Terrorism List (UNSCR 1373), South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, Türkiye Asset Freezing Sanctions List (MASAK), UK FCDO Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL), Ukraine SFMS Blacklist
 
 ## Status
 
-- Last checked: 2026-12-07 (news since 2026-11-30)
-- Verified activity records: 0; awaiting review: 2
+- Last checked: 2026-12-14 (news since 2026-12-07)
+- Verified activity records: 0; awaiting review: 4
+- UN listing notes mention: deceased (see notes below)
 
 **UN listing notes:**
 
-> Senior member of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115). Recruited for ISIL and instructed individuals to perpetrate terrorist acts via online video INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals
+> Senior member of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115). Recruited for ISIL and instructed individuals to perpetrate terrorist acts via online video. Reportedly deceased in the summer of 2022. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals
 
 ## Verified activity history
 

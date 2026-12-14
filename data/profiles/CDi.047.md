@@ -7,12 +7,12 @@
 **Countries:** Democratic Republic of the Congo; Uganda
 **Date(s) of birth:** 1959-1965
 **Designation:** Commander, doctor and head of external logistics of the Allied Democratic Forces (ADF) (CDe.001)
-**Also sanctioned by:** Argentina RePET Sanctions, Australian Sanctions Consolidated List, EU Council Official Journal Sanctioned Entities, French National Asset Freezing System, Hong Kong Targeted Financial Sanctions (Cap. 537), Japan Economic Sanctions and List of Eligible People, Monaco National Fund Freezing List, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, UK FCDO Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL), Ukraine SFMS Blacklist
+**Also sanctioned by:** Argentina RePET Sanctions, Australian Sanctions Consolidated List, EU Council Official Journal Sanctioned Entities, French National Asset Freezing System, Hong Kong Targeted Financial Sanctions (Cap. 537), Japan MOF Economic Sanctions and List of Designated Persons, Monaco National Fund Freezing List, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, UK FCDO Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL), Ukraine SFMS Blacklist
 
 ## Status
 
-- Last checked: 2026-12-07 (news since 2026-11-07)
-- Verified activity records: 0; awaiting review: 3
+- Last checked: 2026-12-14 (news since 2026-11-14)
+- Verified activity records: 0; awaiting review: 4
 
 **UN listing notes:**
 

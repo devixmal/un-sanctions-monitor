@@ -4,12 +4,12 @@
 
 **Also known as:** Amin Industrial Compound; Amin Industrial Company
 **Countries:** Iran (Islamic Republic of)
-**Also sanctioned by:** Australian Sanctions Consolidated List, Canadian Consolidated Autonomous Sanctions List, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Israel Prevention of Distribution and Financing of WMDs designations, Japan Economic Sanctions and List of Eligible People, Japan METI End User List, Monaco National Fund Freezing List, Qatar Unified Record of Persons and Entities on Sanction List, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, Türkiye Asset Freezing Sanctions List (MASAK), UK FCDO Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL), Ukraine NSDC State Register of Sanctions
+**Also sanctioned by:** Australian Sanctions Consolidated List, Canadian Consolidated Autonomous Sanctions List, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Israel Prevention of Distribution and Financing of WMDs designations, Japan METI End User List, Japan MOF Economic Sanctions and List of Designated Persons, Monaco National Fund Freezing List, Qatar Unified Record of Persons and Entities on Sanction List, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, Türkiye Asset Freezing Sanctions List (MASAK), UK FCDO Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL), Ukraine NSDC State Register of Sanctions
 
 ## Status
 
-- Last checked: 2026-12-07 (news since 2026-11-07)
-- Verified activity records: 0; awaiting review: 1
+- Last checked: 2026-12-14 (news since 2026-11-14)
+- Verified activity records: 0; awaiting review: 2
 
 **UN listing notes:**
 

@@ -7,7 +7,7 @@
 
 ## Status
 
-- Last checked: 2026-12-07 (news since 2026-11-15)
+- Last checked: 2026-12-14 (news since 2026-11-15)
 - Verified activity records: 0; awaiting review: 2
 
 **UN listing notes:**

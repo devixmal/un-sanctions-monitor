@@ -16681,7 +16681,7 @@
    "Mohamed Ben Belgacem Awani",
    "Mohamed Aouani"
   ],
-  "comments": "Professor of Chemistry. Deported from Italy to Tunisia on 27 Aug. 2006. Legally changed family name from Aouani to Lakhal in 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+  "comments": "Professor of Chemistry. Deported from Italy to Tunisia on 27 Aug. 2006. Legally changed family name from Aouani to Lakhal in 2014. Arrested in Tunis, Tunisia in May 2021. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
   "countries": [
    "Tunisia"
   ],
@@ -16695,7 +16695,7 @@
   "documents": [
    "National Identification Number W374031 Tunisia"
   ],
-  "hash": "d4d2ff4312b1ac4b7babef74d1b49c8bfcc1586bb68a536a2817ef95a8434205",
+  "hash": "a85d66ba336902692a7083b696ddf15d6c930e0af4bbaf5a3510c17b52911e59",
   "kind": "individual",
   "last_updated": [
    "2004-11-26",
@@ -16705,7 +16705,8 @@
    "2014-11-24",
    "2019-12-06",
    "2020-05-07",
-   "2023-10-30"
+   "2023-10-30",
+   "2026-12-10"
   ],
   "listed_on": "2002-04-24",
   "low_aliases": [
@@ -18023,10 +18024,9 @@
  },
  "QDi.142": {
   "aliases": [],
-  "comments": "Sentenced to ten years of imprisonment by the Court of first instance of Milan on 21 Sep. 2006. In custody in Italy. Due for release on 6 Jan. 2012. Subject to expulsion from Italy after serving the sentence INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+  "comments": "Sentenced to ten years of imprisonment by the Court of first instance of Milan on 21 Sep. 2006. He was in custody in Italy and due for release on 6 Jan. 2012. On 27 July 2012, he was deported from Italy and as of August 2026 he was in Egypt. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
   "countries": [
-   "Egypt",
-   "Italy"
+   "Egypt"
   ],
   "designation": [],
   "dobs": [
@@ -18034,7 +18034,7 @@
   ],
   "doc_numbers": [],
   "documents": [],
-  "hash": "7918c5fc68e3db156a8e38b694a22bf10c36399bebd950078f87c5a07a3a32c2",
+  "hash": "0fbcf9a0e43e2fb4ecd6e703396ae86636fbfb87d0e22abb52b17f93f973b2be",
   "kind": "individual",
   "last_updated": [
    "2005-09-09",
@@ -18042,7 +18042,8 @@
    "2011-05-16",
    "2017-03-29",
    "2019-05-01",
-   "2022-11-08"
+   "2022-11-08",
+   "2026-12-10"
   ],
   "listed_on": "2003-11-12",
   "low_aliases": [
@@ -18106,11 +18107,12 @@
   ],
   "designation": [],
   "dobs": [
-   "1975-11-01"
+   "1975-11-01",
+   "1974-11-01"
   ],
   "doc_numbers": [],
   "documents": [],
-  "hash": "dc2456680d812a0eea71116bbac9fb1d8abc5003cb3ef44ff41a0e14866e0f6c",
+  "hash": "22ff506e801b7f806a071abfb53904e693526ba8786ab00a53e76110a653267c",
   "kind": "individual",
   "last_updated": [
    "2005-09-09",
@@ -18119,7 +18121,8 @@
    "2015-12-10",
    "2019-03-29",
    "2019-05-01",
-   "2022-11-08"
+   "2022-11-08",
+   "2026-12-10"
   ],
   "listed_on": "2003-11-12",
   "low_aliases": [],
@@ -18807,7 +18810,7 @@
   ],
   "doc_numbers": [],
   "documents": [],
-  "hash": "a0bf663342fb7238dc89e53fc1a0061732e5f77516a6274e5632c17bd7337cdc",
+  "hash": "01fc433a2165bdd95d0d33e32facd0f732b19e90bf810119aaeb2ba2d8a9fa35",
   "kind": "individual",
   "last_updated": [
    "2005-10-06",
@@ -18815,7 +18818,8 @@
    "2012-01-25",
    "2019-12-06",
    "2023-10-30",
-   "2026-11-20"
+   "2026-11-20",
+   "2026-12-10"
   ],
   "listed_on": "2005-09-29",
   "low_aliases": [],
@@ -18830,8 +18834,7 @@
  "QDi.203": {
   "aliases": [
    "Kaua Omar Achmed",
-   "Kawa Hamawandi",
-   "Kawa Omar Ahmed"
+   "Kawa Hamawandi"
   ],
   "comments": "Mother’s name: Farida Hussein Khadir. Released from custody in Germany on 10 Dec. 2010 and relocated to Iraq on 6 Dec. 2011 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
   "countries": [
@@ -18847,16 +18850,16 @@
   "documents": [
    "Passport German travel document (“Reiseausweis”) A 0139243"
   ],
-  "hash": "39476678dc4cf4067ca48a630e13e8ff1e74af795af6f50f4daf53b9b322e903",
+  "hash": "0d9797bfc02cb84ce22fd2022394720dc15af82365f627d9574cd6510f62b2f7",
   "kind": "individual",
   "last_updated": [
    "2006-07-31",
    "2010-01-25",
    "2011-12-13",
    "2012-11-15",
-   "2015-12-10",
    "2019-05-01",
-   "2022-11-08"
+   "2022-11-08",
+   "2026-12-10"
   ],
   "listed_on": "2005-12-06",
   "low_aliases": [],
@@ -20405,13 +20408,14 @@
   ],
   "doc_numbers": [],
   "documents": [],
-  "hash": "85612c9f44857dba0f37e85d18aef608c2ad47f31f2fc68ccd41e674e0f34853",
+  "hash": "80658e4ebd69b49cef0b1fad17da1535d90ed4cd2abfd1dec37e89bc99de996a",
   "kind": "individual",
   "last_updated": [
    "2015-12-10",
    "2016-01-15",
    "2019-05-01",
-   "2022-11-08"
+   "2022-11-08",
+   "2026-12-10"
   ],
   "listed_on": "2010-03-11",
   "low_aliases": [
@@ -20419,7 +20423,9 @@
    "Abu Akram"
   ],
   "name": "AKRAM TURKI HISHAN AL-MAZIDIH",
-  "nationality": [],
+  "nationality": [
+   "Syrian Arab Republic"
+  ],
   "original_script": "أكرم تركي هاشم المزيده",
   "ref": "QDi.276",
   "regime": "Al-Qaida"
@@ -20441,12 +20447,13 @@
   ],
   "doc_numbers": [],
   "documents": [],
-  "hash": "bfe84688ad81ed8b2be365c31daaf2e1ce4bd9cae51819c1aee64c0925ab4f07",
+  "hash": "d6570f369e106a0f0fdcf07ecb47893bb621fe29fa1340e34c3ab2809b6ee2ed",
   "kind": "individual",
   "last_updated": [
    "2015-12-10",
    "2019-05-01",
-   "2022-11-08"
+   "2022-11-08",
+   "2026-12-10"
   ],
   "listed_on": "2010-03-11",
   "low_aliases": [
@@ -20454,7 +20461,9 @@
    "Abu Ghazzy"
   ],
   "name": "GHAZY FEZZA HISHAN AL-MAZIDIH",
-  "nationality": [],
+  "nationality": [
+   "Syrian Arab Republic"
+  ],
   "original_script": "غازي فيزا هاشم المزيده",
   "ref": "QDi.277",
   "regime": "Al-Qaida"
@@ -21588,7 +21597,7 @@
    "Muhammad Jamal Abdu",
    "Muhammad Jamal"
   ],
-  "comments": "rained in Afghanistan in the late 1980s with Al-Qaida (QDe.004) to make bombs. Former top military commander of the Egyptian Islamic Jihad (QDe.003). Since 2011, established Muhammad Jamal Network (MJN) (QDe.136) and terrorist training camps in Egypt and Libya. Conducted MJN’s terrorist activities with support from Al-Qaida in the Arabian Peninsula (AQAP) (QDe.129). Reported to be involved in the attack on the United States Mission in Benghazi, Libya, on 11 Sep. 2012. Headed Nasr City terrorist cell in Egypt in 2012. Linked to Aiman al-Zawahiri (QDi.006) and the leadership of AQAP and the Organization of Al-Qaida in the Islamic Maghreb (AQIM) (QDe.014). Arrested and imprisoned multiple times by Egyptian authorities since ca. 2000. Released in 2011 but re-arrested by Egyptian authorities in Nov. 2012. Imprisoned in Egypt pending trial as of Sep. 2013. Wife’s name is Samah ‘Ali Al-Dahabani (Yemeni national) INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+  "comments": "Trained in Afghanistan in the late 1980s with Al-Qaida (QDe.004) to make bombs. Former top military commander of the Egyptian Islamic Jihad (QDe.003). Since 2011, established Muhammad Jamal Network (MJN) (QDe.136) and terrorist training camps in Egypt and Libya. Conducted MJN’s terrorist activities with support from Al-Qaida in the Arabian Peninsula (AQAP) (QDe.129). Reported to be involved in the attack on the United States Mission in Benghazi, Libya, on 11 Sep. 2012. Headed Nasr City terrorist cell in Egypt in 2012. Linked to Aiman al-Zawahiri (QDi.006) and the leadership of AQAP and the Organization of Al-Qaida in the Islamic Maghreb (AQIM) (QDe.014). Arrested and imprisoned multiple times by Egyptian authorities since ca. 2000. Released in 2011 but re-arrested by Egyptian authorities in Nov. 2012. He was convicted and sentenced to life imprisonment and as of August 2026 he was serving his prison sentence in Egypt. Wife’s name is Samah ‘Ali Al-Dahabani (Yemeni national) INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
   "countries": [
    "Egypt"
   ],
@@ -21606,11 +21615,12 @@
    "Passport Egypt",
    "Passport 388181 Yemen"
   ],
-  "hash": "b12f6e9bf168b0c81cac11b9b55c0c8ea4b8ab436bca9a9d9b88327bc972885a",
+  "hash": "3f0812c73d0d17a2245d8590a80d0ab80bba6545d953e5bb456327c86e681c0d",
   "kind": "individual",
   "last_updated": [
    "2019-05-01",
-   "2022-11-08"
+   "2022-11-08",
+   "2026-12-10"
   ],
   "listed_on": "2013-10-21",
   "low_aliases": [
@@ -22000,7 +22010,7 @@
    "Abu Abdalla al-Harbi",
    "Azam A.R. Alsbhua"
   ],
-  "comments": "Has ties to numerous senior Al-Qaida (QDe.004) leaders. Wanted by the Saudi Arabian Government for terrorism. Father's name is Abdullah Razeeq al Mouled al Sbhua. Physical description: eye colour: dark; hair colour: dark; complexion: dark. Speaks Arabic. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+  "comments": "Reportedly deceased as of August 2026. Has ties to numerous senior Al-Qaida (QDe.004) leaders. Wanted by the Saudi Arabian Government for terrorism. Father's name is Abdullah Razeeq al Mouled al Sbhua. Physical description: eye colour: dark; hair colour: dark; complexion: dark. Speaks Arabic. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
   "countries": [
    "Saudi Arabia"
   ],
@@ -22016,12 +22026,13 @@
    "Passport C389664 Saudi Arabia",
    "National Identification Number 1024026187"
   ],
-  "hash": "7046e782b3041429f0f95ce2bea2ed11b956e61cd7173be7be57f46c7ba971b1",
+  "hash": "7807764f9b8375d9cd405280a12dd6b85234d96cfecdd90a6e73c6ebf6dc7f3a",
   "kind": "individual",
   "last_updated": [
    "2019-12-06",
    "2020-09-10",
-   "2023-10-30"
+   "2023-10-30",
+   "2026-12-10"
   ],
   "listed_on": "2014-09-23",
   "low_aliases": [],
@@ -22289,25 +22300,27 @@
    "Umar Muhammad Khalil Mustafa",
    "Abdul Rahman Muhammad al-Bayati",
    "Tahir Muhammad Khalil Mustafa al-Bayati",
-   "Aliazra Ra’ad Ahmad"
+   "Aliazra Ra’ad Ahmad",
+   "‘Abd al-Rahman Muhammad Mustafa Al-Qaduli"
   ],
-  "comments": "Senior Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (AQI) (QDe.115), official. Reportedly killed in Syria in 2016. Previously served as a representative of AQI to Al-Qaida (QDe.004) senior leadership in Pakistan INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+  "comments": "He was a senior member of Al-Qaida (QDe.004), serving as the representative of AQI to Al-Qaida’s (QDe.004) senior leadership in Pakistan. He later joined and pledged allegiance to Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (AQI) (QDe.115), as a senior official. Reportedly killed in Syria on 24 March 2016. His mother is Fatema Ya’qub Ibrahim. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
   "countries": [
    "Iraq"
   ],
   "designation": [],
   "dobs": [
-   "1959",
+   "1959-10-01",
    "1957"
   ],
   "doc_numbers": [],
   "documents": [],
-  "hash": "1da26f17c2542a6002fcc66953b5e222d6f4b46e70d3d2d6add803c0f9e19e00",
+  "hash": "4c4859b52eff98885e1f4ed24d86d13659023f67cf345f5572871819c5b22608",
   "kind": "individual",
   "last_updated": [
    "2019-12-06",
    "2023-10-30",
-   "2023-12-14"
+   "2023-12-14",
+   "2026-12-10"
   ],
   "listed_on": "2014-09-23",
   "low_aliases": [
@@ -22317,13 +22330,28 @@
    "Abu Ala",
    "Abu Hasan",
    "Abu Muhammad",
-   "Abu Zayna"
+   "Abu Zayna",
+   "Abu Ala’a",
+   "Abu Eman",
+   "Hajji Eman",
+   "Sayyid Dakhil",
+   "Abu Zaynab",
+   "Hajji Taha",
+   "Abdallah Rashid al-Baghdadi",
+   "Abu Hasan Qardash",
+   "Abu Ala’a Al-Anbari",
+   "Abu Suhayb al-Iraqi",
+   "Abu Mus’ab al-Shami",
+   "Abu Ala al-Durr al-Islam",
+   "Abu Ubayda",
+   "Abu Alaa al-Afri",
+   "Haji Imam"
   ],
-  "name": "‘ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI",
+  "name": "‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR",
   "nationality": [
    "Iraq"
   ],
-  "original_script": "",
+  "original_script": "عبد الرحمن محمد مصطفى عبد القادر قدو أل شیخلار",
   "ref": "QDi.339",
   "regime": "Al-Qaida"
  },
@@ -23283,7 +23311,7 @@
   "aliases": [
    "Tarad Aljarba"
   ],
-  "comments": "Border emir of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115) as of Apr. 2015, and ISIL’s leader for operations outside of the Syrian Arab Republic and Iraq as of mid-2014. Facilitated the travel from Turkey to the Syrian Arab Republic of prospective ISIL fighters from Australia, Europe, and the Middle East. Managed ISIL’s guesthouse in Azaz, Syrian Arabic Republic as of 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+  "comments": "Reportedly deceased as of August 2026. Border emir of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115) as of Apr. 2015, and ISIL’s leader for operations outside of the Syrian Arab Republic and Iraq as of mid-2014. Facilitated the travel from Turkey to the Syrian Arab Republic of prospective ISIL fighters from Australia, Europe, and the Middle East. Managed ISIL’s guesthouse in Azaz, Syrian Arabic Republic as of 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
   "countries": [
    "Saudi Arabia"
   ],
@@ -23299,12 +23327,13 @@
    "Passport E704088",
    "National Identification Number 1121628414"
   ],
-  "hash": "f94fed95ef651b110a8cf69708274d58ac0da035c96f78536a1a9562f63381ea",
+  "hash": "4aeb25b4492f76bf601b0d01b19fc58434314518b93d3366e2870630229ab7a3",
   "kind": "individual",
   "last_updated": [
    "2019-12-06",
    "2020-09-10",
-   "2023-10-30"
+   "2023-10-30",
+   "2026-12-10"
   ],
   "listed_on": "2015-09-29",
   "low_aliases": [
@@ -24162,10 +24191,11 @@
  },
  "QDi.403": {
   "aliases": [],
-  "comments": "German foreign terrorist fighter for Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (QDe.115). Physical description: eye colour: brown; hair colour: black; height: 178cm; weight: 80kg. European arrest warrant issued by the investigating judge of the German Federal Supreme Court on 13 Aug. 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+  "comments": "German foreign terrorist fighter for Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (QDe.115). Detained in Syria before being transferred to Iraq in early 2026, where he remains in detention. Physical description: eye colour: brown; hair colour: black; height: 178cm; weight: 80kg. European arrest warrant issued by the investigating judge of the German Federal Supreme Court on 13 Aug. 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
   "countries": [
    "Algeria",
-   "Germany"
+   "Germany",
+   "Iraq"
   ],
   "designation": [],
   "dobs": [
@@ -24177,10 +24207,11 @@
   "documents": [
    "National Identification Number national identity card number 5802098444 Germany"
   ],
-  "hash": "43f85adc070cee2c30e3b0c034463040fc9368131993a0dd008ce5cd2889db8a",
+  "hash": "7e9849cb4a3db9590843f18c2c558ea82ce551452671edc5c1994b9ceca4cef7",
   "kind": "individual",
   "last_updated": [
-   "2022-11-08"
+   "2022-11-08",
+   "2026-12-10"
   ],
   "listed_on": "2017-06-16",
   "low_aliases": [
@@ -25271,9 +25302,10 @@
    "Ashraf al-Gizani",
    "Abu ‘Ubaydah al-Kafi",
    "Achref Ben Fethi Ben Mabrouk Guizani",
-   "Achraf Ben Fathi Ben Mabrouk Guizani"
+   "Achraf Ben Fathi Ben Mabrouk Guizani",
+   "Abu Obeida El Kefi"
   ],
-  "comments": "Senior member of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115). Recruited for ISIL and instructed individuals to perpetrate terrorist acts via online video INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+  "comments": "Senior member of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115). Recruited for ISIL and instructed individuals to perpetrate terrorist acts via online video. Reportedly deceased in the summer of 2022. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
   "countries": [
    "Tunisia"
   ],
@@ -25282,14 +25314,18 @@
    "1991-10-05"
   ],
   "doc_numbers": [
-   "13601334"
+   "13601334",
+   "R942354"
   ],
   "documents": [
-   "National Identification Number 13601334 Tunisia"
+   "National Identification Number 13601334 Tunisia",
+   "Passport R942354 Tunisia"
   ],
-  "hash": "173a9b18c19499f25d5614c23f49e4cf9339af29ca200739575464f6457caab3",
+  "hash": "5bcefb01824d84ebd9b7a5f968c02be515663f69726b5c0c3f8df74747212b7f",
   "kind": "individual",
-  "last_updated": [],
+  "last_updated": [
+   "2026-12-10"
+  ],
   "listed_on": "2021-12-29",
   "low_aliases": [],
   "name": "ASHRAF AL-QIZANI",
