@@ -12,7 +12,7 @@
 
 ## Status
 
-- Last checked: 2026-12-14 (news since 2026-12-06)
+- Last checked: 2026-12-21 (news since 2026-12-06)
 - Verified activity records: 0; awaiting review: 4
 - UN listing notes mention: detained, released (see notes below)
 

@@ -12,7 +12,7 @@
 
 ## Status
 
-- Last checked: 2026-12-14 (news since 2026-11-29)
+- Last checked: 2026-12-21 (news since 2026-11-29)
 - Verified activity records: 0; awaiting review: 3
 - UN listing notes mention: convicted (see notes below)
 
