@@ -122,15 +122,17 @@
   "aliases": [
    "Mouvement du 23 mars"
   ],
-  "comments": "e-mail: mouvementdu23mars1@gmail.com INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Entities",
+  "comments": "Reportedly rebranded in October 2026; former members/structures reportedly integrated into the Front pour la Refondation de la Nation (FRN), listed under (CDe.010). e-mail: mouvementdu23mars1@gmail.com INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Entities",
   "countries": [],
   "designation": [],
   "dobs": [],
   "doc_numbers": [],
   "documents": [],
-  "hash": "cf801a8a823e28a04b36abb56f53f092f4d45fff9ae01466ba828ef7df23fe4c",
+  "hash": "681ebedfb11e9211b2f17c69d37515fe41a676dd099635c636ec342a959feee6",
   "kind": "entity",
-  "last_updated": [],
+  "last_updated": [
+   "2026-12-22"
+  ],
   "listed_on": "2012-12-31",
   "low_aliases": [],
   "name": "M23",

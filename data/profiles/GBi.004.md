@@ -8,12 +8,12 @@
 **Date(s) of birth:** 1954-12-18
 **Designation:** Major; Protocol Advisor to the Armed Forces Chief of Staff; Colonel; Chief of Protocol of the Headquarters of the Armed Forces (subsequently)
 **Documents:** Passport AAISO40158
-**Also sanctioned by:** Argentina RePET Sanctions, Australian Sanctions Consolidated List, EU Consolidated Travel Bans, EU Sanctions Map, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, UK FCDO Sanctions List, Ukraine NSDC State Register of Sanctions
+**Also sanctioned by:** Argentina RePET Sanctions, Australia DFAT Sanctions Consolidated List, EU Consolidated Travel Bans, EU Sanctions Map, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, UK FCDO Sanctions List, Ukraine NSDC State Register of Sanctions
 
 ## Status
 
-- Last checked: 2026-12-21 (news since 2026-11-21)
-- Verified activity records: 0; awaiting review: 3
+- Last checked: 2026-12-28 (news since 2026-11-28)
+- Verified activity records: 0; awaiting review: 4
 
 **UN listing notes:**
 

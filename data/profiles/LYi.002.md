@@ -4,12 +4,12 @@
 
 **Date(s) of birth:** 1946
 **Designation:** Head of Muammar Qadhafi's personal security
-**Also sanctioned by:** Australian Sanctions Consolidated List, EU Consolidated Travel Bans, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), EU Sanctions Map, French National Asset Freezing System, Monaco National Fund Freezing List, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, UK FCDO Sanctions List
+**Also sanctioned by:** Australia DFAT Sanctions Consolidated List, EU Consolidated Travel Bans, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), EU Sanctions Map, French National Asset Freezing System, Monaco National Fund Freezing List, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, UK FCDO Sanctions List
 
 ## Status
 
-- Last checked: 2026-12-21 (news since 2026-11-21)
-- Verified activity records: 0; awaiting review: 1
+- Last checked: 2026-12-28 (news since 2026-11-28)
+- Verified activity records: 0; awaiting review: 2
 
 **UN listing notes:**
 

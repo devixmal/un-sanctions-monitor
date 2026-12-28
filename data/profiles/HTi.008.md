@@ -2,12 +2,12 @@
 
 **UN reference:** HTi.008 · **Type:** individual · **Regime:** Haiti · **Listed:** 2025-10-17
 
-**Also sanctioned by:** Argentina RePET Sanctions, Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Japan MOF Economic Sanctions and List of Designated Persons, Monaco National Fund Freezing List, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, UK FCDO Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL)
+**Also sanctioned by:** Argentina RePET Sanctions, Australia DFAT Sanctions Consolidated List, Belgian Financial Sanctions, Canada Consolidated Autonomous Sanctions List, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Japan MOF Economic Sanctions and List of Designated Persons, Monaco National Fund Freezing List, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, UK FCDO Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL)
 
 ## Status
 
-- Last checked: 2026-12-21 (news since 2026-11-21)
-- Verified activity records: 0; awaiting review: 7
+- Last checked: 2026-12-28 (news since 2026-11-28)
+- Verified activity records: 0; awaiting review: 8
 
 ## Verified activity history
 

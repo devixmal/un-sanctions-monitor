@@ -1,54 +1,55 @@
-2026-12-21 07:55:47,911 INFO Review decisions synced: {'verified': 0, 'rejected': 0, 'pending': 0}
-2026-12-21 07:55:47,912 INFO Relevance filter: keyword heuristic (set ANTHROPIC_API_KEY for far fewer false positives)
-2026-12-21 07:55:48,701 INFO UN list: 1008 records (733 individuals, 275 entities)
-2026-12-21 07:55:48,839 INFO == Other sanctions lists: starting
-2026-12-21 07:55:51,821 INFO OpenSanctions: 74811 rows read, 1061 UN rows, 997 matched to the UN list
-2026-12-21 07:55:51,836 INFO OpenSanctions: 997 UN parties linked to other lists
-2026-12-21 07:55:51,837 INFO == Other sanctions lists: finished in 0.0 min
-2026-12-21 07:55:51,837 INFO == Watched feeds: starting
-2026-12-21 07:55:54,061 INFO == Watched feeds: finished in 0.0 min
-2026-12-21 07:55:54,062 INFO == Official releases: starting
-2026-12-21 07:55:54,733 INFO Official source US Treasury press releases: 10 listed, 1 new read
-2026-12-21 07:56:03,891 WARNING Official source US OFAC recent actions: no items found
-2026-12-21 07:56:05,547 INFO Official source US Justice Department press releases: 25 listed, 25 new read
-2026-12-21 07:56:05,662 WARNING Official source FBI press releases failed: HTTP 403
-2026-12-21 07:56:06,984 INFO Official source UK Office of Financial Sanctions Implementation: 10 listed, 2 new read
-2026-12-21 07:56:06,985 INFO == Official releases: finished in 0.2 min
-2026-12-21 07:56:06,985 INFO == UN reports: starting
-2026-12-21 07:56:13,318 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1267/monitoring-team/reports: 66 documents listed
-2026-12-21 07:56:19,160 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1988/monitoring-team/reports: 31 documents listed
-2026-12-21 07:56:19,218 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1533/panel-of-experts/expert-reports: 56 documents listed
-2026-12-21 07:56:23,442 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1591/panel-of-experts/reports: 32 documents listed
-2026-12-21 07:56:27,965 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1718/panel_experts/reports: 33 documents listed
-2026-12-21 07:56:33,362 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1970/panel-experts/reports: 25 documents listed
-2026-12-21 07:56:37,545 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2127/panel-of-experts/reports: 35 documents listed
-2026-12-21 07:56:38,775 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2140/panel-of-experts/work-and-mandate/reports: 29 documents listed
-2026-12-21 07:56:42,932 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2206/panel-of-experts/reports: 35 documents listed
-2026-12-21 07:56:44,530 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2653/PoE/Reports: 20 documents listed
-2026-12-21 07:56:46,816 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2713/work-and-mandate/reports: 40 documents listed
-2026-12-21 07:56:50,989 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2745/panel-of-experts/reports: 35 documents listed
-2026-12-21 07:56:51,241 INFO Reports page https://www.securitycouncilreport.org/un_documents_type/sanctions-committee-documents/: 13 documents listed
-2026-12-21 07:56:51,241 INFO == UN reports: finished in 0.7 min
-2026-12-21 07:56:51,241 INFO == News sweep: starting
-2026-12-21 07:56:51,520 INFO GDELT GKG: scanning 1276 files (2026-12-14T16:26:07+00:00 → 2026-12-21T07:56:51+00:00) for 2468 names + 968 nicknames
-2026-12-21 07:57:06,240 INFO GDELT GKG progress 100/1276 files, 113684 articles, 202 matches
-2026-12-21 07:57:20,078 INFO GDELT GKG progress 200/1276 files, 232060 articles, 350 matches
-2026-12-21 07:57:33,841 INFO GDELT GKG progress 300/1276 files, 350272 articles, 447 matches
-2026-12-21 07:57:47,525 INFO GDELT GKG progress 400/1276 files, 461664 articles, 651 matches
-2026-12-21 07:57:59,628 INFO GDELT GKG progress 500/1276 files, 535958 articles, 874 matches
-2026-12-21 07:58:09,608 INFO GDELT GKG progress 600/1276 files, 589986 articles, 956 matches
-2026-12-21 07:58:24,507 INFO GDELT GKG progress 700/1276 files, 726069 articles, 1069 matches
-2026-12-21 07:58:44,362 INFO GDELT GKG progress 800/1276 files, 964789 articles, 1195 matches
-2026-12-21 07:59:04,285 INFO GDELT GKG progress 900/1276 files, 1201936 articles, 1346 matches
-2026-12-21 07:59:24,548 INFO GDELT GKG progress 1000/1276 files, 1438475 articles, 1463 matches
-2026-12-21 07:59:42,271 INFO GDELT GKG progress 1100/1276 files, 1636129 articles, 1587 matches
-2026-12-21 07:59:56,880 INFO GDELT GKG progress 1200/1276 files, 1776957 articles, 1652 matches
-2026-12-21 08:00:07,324 INFO GDELT GKG done: 1271 files ok, 5 missing, 0 failed, 1876801 articles scanned, 1719 matches
-2026-12-21 08:00:07,904 WARNING Google News is rate-limiting (HTTP 429); pausing 15 min
-2026-12-21 08:16:04,452 INFO Google News progress 0/1008
-2026-12-21 08:16:08,708 ERROR google_news switched off for this run: HTTP 429 (blocked again after pausing)
-2026-12-21 08:16:08,958 INFO 753 new candidate items across 79 parties
-2026-12-21 08:19:01,242 INFO == News sweep: finished in 22.2 min
-2026-12-21 08:19:01,243 INFO Done in 23.2 min. 209 news items on 44 parties; 1 mentions in UN/US/UK official releases; 7 official-feed mentions; 31 borderline items to review; ⚠ 1 source problem(s)
-2026-12-21 08:19:03,712 INFO Review checklists: https://github.com/devixmal/un-sanctions-monitor/issues/81, https://github.com/devixmal/un-sanctions-monitor/issues/82, https://github.com/devixmal/un-sanctions-monitor/issues/83
-2026-12-21 08:19:04,135 INFO Alerts delivered via: report file, review checklists
+2026-12-28 08:53:09,361 INFO Review decisions synced: {'verified': 0, 'rejected': 0, 'pending': 0}
+2026-12-28 08:53:09,361 INFO Relevance filter: keyword heuristic (set ANTHROPIC_API_KEY for far fewer false positives)
+2026-12-28 08:53:10,063 INFO UN list: 1008 records (733 individuals, 275 entities)
+2026-12-28 08:53:10,206 INFO == Other sanctions lists: starting
+2026-12-28 08:53:12,724 INFO OpenSanctions: 74906 rows read, 1061 UN rows, 997 matched to the UN list
+2026-12-28 08:53:12,740 INFO OpenSanctions: 997 UN parties linked to other lists
+2026-12-28 08:53:12,740 INFO == Other sanctions lists: finished in 0.0 min
+2026-12-28 08:53:12,740 INFO == Watched feeds: starting
+2026-12-28 08:53:14,766 INFO == Watched feeds: finished in 0.0 min
+2026-12-28 08:53:14,766 INFO == Official releases: starting
+2026-12-28 08:53:15,235 INFO Official source US Treasury press releases: 10 listed, 2 new read
+2026-12-28 08:53:23,313 WARNING Official source US OFAC recent actions: no items found
+2026-12-28 08:53:23,347 WARNING Official source US Justice Department press releases failed: HTTP 401
+2026-12-28 08:53:23,446 WARNING Official source FBI press releases failed: HTTP 403
+2026-12-28 08:53:24,095 INFO Official source UK Office of Financial Sanctions Implementation: 10 listed, 2 new read
+2026-12-28 08:53:24,095 INFO == Official releases: finished in 0.2 min
+2026-12-28 08:53:24,095 INFO == UN reports: starting
+2026-12-28 08:53:26,370 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1267/monitoring-team/reports: 66 documents listed
+2026-12-28 08:53:28,520 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1988/monitoring-team/reports: 31 documents listed
+2026-12-28 08:53:28,586 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1533/panel-of-experts/expert-reports: 56 documents listed
+2026-12-28 08:53:29,908 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1591/panel-of-experts/reports: 32 documents listed
+2026-12-28 08:53:32,038 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1718/panel_experts/reports: 33 documents listed
+2026-12-28 08:53:33,863 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/1970/panel-experts/reports: 25 documents listed
+2026-12-28 08:53:35,603 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2127/panel-of-experts/reports: 35 documents listed
+2026-12-28 08:53:35,811 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2140/panel-of-experts/work-and-mandate/reports: 29 documents listed
+2026-12-28 08:53:37,302 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2206/panel-of-experts/reports: 35 documents listed
+2026-12-28 08:53:37,714 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2653/PoE/Reports: 20 documents listed
+2026-12-28 08:53:38,805 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2713/work-and-mandate/reports: 40 documents listed
+2026-12-28 08:53:40,396 INFO Reports page https://main.un.org/securitycouncil/en/sanctions/2745/panel-of-experts/reports: 35 documents listed
+2026-12-28 08:53:41,325 INFO Reports page https://www.securitycouncilreport.org/un_documents_type/sanctions-committee-documents/: 13 documents listed
+2026-12-28 08:53:41,325 INFO == UN reports: finished in 0.3 min
+2026-12-28 08:53:41,325 INFO == News sweep: starting
+2026-12-28 08:53:41,566 INFO GDELT GKG: scanning 1352 files (2026-12-21T07:56:51+00:00 → 2026-12-28T08:53:41+00:00) for 2468 names + 969 nicknames
+2026-12-28 08:53:48,621 INFO GDELT GKG progress 100/1352 files, 103215 articles, 165 matches
+2026-12-28 08:53:55,815 INFO GDELT GKG progress 200/1352 files, 209442 articles, 307 matches
+2026-12-28 08:54:02,410 INFO GDELT GKG progress 300/1352 files, 305556 articles, 528 matches
+2026-12-28 08:54:07,340 INFO GDELT GKG progress 400/1352 files, 376871 articles, 1022 matches
+2026-12-28 08:54:11,614 INFO GDELT GKG progress 500/1352 files, 426400 articles, 1191 matches
+2026-12-28 08:54:15,643 INFO GDELT GKG progress 600/1352 files, 478117 articles, 1439 matches
+2026-12-28 08:54:22,328 INFO GDELT GKG progress 700/1352 files, 588207 articles, 1549 matches
+2026-12-28 08:54:34,834 INFO GDELT GKG progress 800/1352 files, 809746 articles, 1692 matches
+2026-12-28 08:54:47,224 INFO GDELT GKG progress 900/1352 files, 1031083 articles, 1835 matches
+2026-12-28 08:54:58,791 INFO GDELT GKG progress 1000/1352 files, 1228346 articles, 2021 matches
+2026-12-28 08:55:07,477 INFO GDELT GKG progress 1100/1352 files, 1376412 articles, 2143 matches
+2026-12-28 08:55:15,179 INFO GDELT GKG progress 1200/1352 files, 1501768 articles, 2327 matches
+2026-12-28 08:55:22,366 INFO GDELT GKG progress 1300/1352 files, 1625631 articles, 2494 matches
+2026-12-28 08:55:26,037 INFO GDELT GKG done: 1352 files ok, 0 missing, 0 failed, 1689771 articles scanned, 2532 matches
+2026-12-28 08:55:26,466 INFO Google News progress 0/1008
+2026-12-28 08:57:18,655 WARNING Google News is rate-limiting (HTTP 429); pausing 15 min
+2026-12-28 09:12:27,217 ERROR google_news switched off for this run: HTTP 429 (blocked again after pausing)
+2026-12-28 09:12:27,612 INFO 810 new candidate items across 87 parties
+2026-12-28 09:17:18,390 INFO == News sweep: finished in 23.6 min
+2026-12-28 09:17:18,390 INFO Done in 24.2 min. UN list: +0 / -0 / ~1; 206 news items on 39 parties; 7 official-feed mentions; 994 newly listed by other authorities; 47 borderline items to review; ⚠ 3 source problem(s)
+2026-12-28 09:17:26,853 INFO Review checklists: https://github.com/devixmal/un-sanctions-monitor/issues/84, https://github.com/devixmal/un-sanctions-monitor/issues/85, https://github.com/devixmal/un-sanctions-monitor/issues/86, https://github.com/devixmal/un-sanctions-monitor/issues/87, https://github.com/devixmal/un-sanctions-monitor/issues/88, https://github.com/devixmal/un-sanctions-monitor/issues/89, https://github.com/devixmal/un-sanctions-monitor/issues/90, https://github.com/devixmal/un-sanctions-monitor/issues/91, https://github.com/devixmal/un-sanctions-monitor/issues/92, https://github.com/devixmal/un-sanctions-monitor/issues/93, https://github.com/devixmal/un-sanctions-monitor/issues/94, https://github.com/devixmal/un-sanctions-monitor/issues/95, https://github.com/devixmal/un-sanctions-monitor/issues/96, https://github.com/devixmal/un-sanctions-monitor/issues/97, https://github.com/devixmal/un-sanctions-monitor/issues/98
+2026-12-28 09:17:27,063 INFO Alerts delivered via: report file, review checklists

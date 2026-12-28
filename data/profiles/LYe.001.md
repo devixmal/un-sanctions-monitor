@@ -4,12 +4,12 @@
 
 **Also known as:** Libyan Foreign Investment Company (LFIC)
 **Countries:** Libya
-**Also sanctioned by:** Argentina RePET Sanctions, Australian Sanctions Consolidated List, Belgian Financial Sanctions, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Japan MOF Economic Sanctions and List of Designated Persons, Monaco National Fund Freezing List, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, UK FCDO Sanctions List, Ukraine SFMS Blacklist
+**Also sanctioned by:** Argentina RePET Sanctions, Australia DFAT Sanctions Consolidated List, Belgian Financial Sanctions, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Japan MOF Economic Sanctions and List of Designated Persons, Monaco National Fund Freezing List, South Africa Targeted Financial Sanctions, Switzerland SECO Sanctions/Embargoes, Taiwan Strategic High-Tech Commodities Entity List, UK FCDO Sanctions List, Ukraine SFMS Blacklist
 
 ## Status
 
-- Last checked: 2026-12-21 (news since 2026-11-21)
-- Verified activity records: 0; awaiting review: 15
+- Last checked: 2026-12-28 (news since 2026-11-28)
+- Verified activity records: 0; awaiting review: 18
 
 **UN listing notes:**
 
